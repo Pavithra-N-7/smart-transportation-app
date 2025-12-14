@@ -1,0 +1,88 @@
+[
+    {
+        "id": "1",
+        "type": "Minor Collision",
+        "severity": "Low",
+        "first_aid_required": true,
+        "description": "Vehicle damage with minor or no injuries",
+        "instructions": [
+            "Move vehicles to side of road if possible",
+            "Turn on hazard lights",
+            "Check for injuries",
+            "Exchange information with other drivers",
+            "Document the scene with photos",
+            "Report to police if required"
+        ]
+    },
+    {
+        "id": "2",
+        "type": "Major Collision",
+        "severity": "High",
+        "first_aid_required": true,
+        "description": "Significant vehicle damage with possible serious injuries",
+        "instructions": [
+            "Call emergency services immediately (108)",
+            "Do not move seriously injured people",
+            "Turn off vehicle engines if possible",
+            "Turn on hazard lights or set up warning triangles",
+            "Provide first aid if trained",
+            "Keep injured people warm and comfortable"
+        ]
+    },
+    {
+        "id": "3",
+        "type": "Vehicle Fire",
+        "severity": "High",
+        "first_aid_required": true,
+        "description": "Vehicle on fire or at risk of fire",
+        "instructions": [
+            "Move all people away from the vehicle (at least 100 feet)",
+            "Call emergency services (108)",
+            "Do not return to the vehicle for belongings",
+            "Use a fire extinguisher only if it is safe to do so",
+            "Warn other drivers to keep distance"
+        ]
+    },
+    {
+        "id": "4",
+        "type": "Pedestrian Accident",
+        "severity": "High",
+        "first_aid_required": true,
+        "description": "Accident involving a pedestrian",
+        "instructions": [
+            "Call emergency services immediately (108)",
+            "Do not move the injured person unless absolutely necessary",
+            "Provide first aid if trained",
+            "Cover the person with a blanket to prevent shock",
+            "Remain with the person until help arrives"
+        ]
+    },
+    {
+        "id": "5",
+        "type": "Motorcycle Accident",
+        "severity": "Medium",
+        "first_aid_required": true,
+        "description": "Accident involving a motorcycle",
+        "instructions": [
+            "Call emergency services if injuries are present (108)",
+            "Do not remove the rider's helmet unless absolutely necessary",
+            "Check for breathing and bleeding",
+            "If trained, provide first aid for any injuries",
+            "Keep the injured person still and calm"
+        ]
+    },
+    {
+        "id": "6",
+        "type": "Breakdown",
+        "severity": "Low",
+        "first_aid_required": false,
+        "description": "Vehicle broken down on the road",
+        "instructions": [
+            "Move vehicle off the road if possible",
+            "Turn on hazard lights",
+            "Place warning triangles if available",
+            "Call for roadside assistance",
+            "Stay in a safe location away from traffic"
+        ]
+    }
+]

@@ -1,0 +1,128 @@
+[
+    {
+        "id": "fa_001",
+        "title": "CPR (Cardiopulmonary Resuscitation)",
+        "emergency_level": "Critical",
+        "steps": [
+            "Ensure the scene is safe",
+            "Check if the person is responsive by tapping shoulders and asking loudly",
+            "If unresponsive, call for emergency help (108 in Tamil Nadu)",
+            "Place the person on their back on a firm surface",
+            "Kneel beside the person's chest",
+            "Place the heel of one hand in the center of the chest (between nipples)",
+            "Place your other hand on top of the first hand",
+            "Position your shoulders directly above your hands",
+            "Keep your arms straight and push hard at a rate of 100-120 compressions per minute",
+            "Push down at least 2 inches (5 cm) with each compression",
+            "Allow chest to completely recoil after each compression",
+            "Minimize interruptions in compressions"
+        ],
+        "notes": "Continue CPR until medical help arrives or the person shows signs of life",
+        "warning": "Proper CPR training is recommended. Improper technique may cause injury."
+    },
+    {
+        "id": "fa_002",
+        "title": "Bleeding Control",
+        "emergency_level": "High",
+        "steps": [
+            "Ensure your own safety first (wear gloves if available)",
+            "Have the injured person lie down",
+            "Remove any obvious debris or dirt from the wound",
+            "Apply firm pressure directly on the wound with a clean cloth, gauze, or clothing",
+            "Maintain pressure for 15-20 minutes without checking the wound",
+            "If blood soaks through, add more material without removing the original dressing",
+            "If possible, elevate the wounded area above the heart",
+            "Once bleeding stops, secure the dressing with bandage",
+            "Seek medical attention"
+        ],
+        "notes": "For severe uncontrolled bleeding, a tourniquet may be necessary (if trained)",
+        "warning": "Clean the wound as soon as possible to prevent infection."
+    },
+    {
+        "id": "fa_003",
+        "title": "Burns Treatment",
+        "emergency_level": "Medium",
+        "steps": [
+            "Ensure safety and stop the burning process",
+            "Remove jewelry or tight items around the burn area",
+            "For minor burns, cool the burn with cool (not cold) running water for 10-15 minutes",
+            "Do not apply ice directly to burns",
+            "Cover the burn with a clean, non-stick bandage or cloth",
+            "Take pain relievers if needed",
+            "For major burns, call emergency services (108) immediately",
+            "Do not remove burnt clothing that is stuck to the skin",
+            "Cover the area with a clean cloth or sheet"
+        ],
+        "notes": "Do not apply butter, toothpaste, or other home remedies to burns",
+        "warning": "Seek immediate medical attention for burns that are larger than 3 inches, or affect the face, hands, feet, genitals, or major joints."
+    },
+    {
+        "id": "fa_004",
+        "title": "Fracture and Sprain Care",
+        "emergency_level": "Medium",
+        "steps": [
+            "Stop any activity immediately",
+            "Immobilize the injured area",
+            "Apply cold pack wrapped in cloth for 20 minutes",
+            "Elevate the injured area if possible",
+            "Take pain relievers if necessary",
+            "For suspected fractures, do not attempt to realign the bone",
+            "Create a splint if needed using rigid material",
+            "Seek medical attention, especially for obvious deformities or inability to bear weight"
+        ],
+        "notes": "Follow the R.I.C.E. principle: Rest, Ice, Compression, Elevation",
+        "warning": "Do not move a person with a suspected spine or neck injury unless in immediate danger."
+    },
+    {
+        "id": "fa_005",
+        "title": "Head Injury Treatment",
+        "emergency_level": "High",
+        "steps": [
+            "Assess level of consciousness and breathing",
+            "Call emergency services (108) if person is unconscious or confused",
+            "Keep the person still and lying down",
+            "If they're wearing a helmet, don't remove it",
+            "Apply gentle pressure with clean cloth to stop any bleeding",
+            "Apply cold pack wrapped in cloth for 20 minutes to reduce swelling",
+            "Monitor for changes in alertness, speech, or behavior",
+            "If vomiting occurs, turn the person's head to the side to prevent choking"
+        ],
+        "notes": "Even minor head injuries can be serious; monitoring is essential",
+        "warning": "Seek immediate medical attention for severe headache, repeated vomiting, seizures, or loss of consciousness."
+    },
+    {
+        "id": "fa_006",
+        "title": "Choking Response",
+        "emergency_level": "Critical",
+        "steps": [
+            "Ask 'Are you choking?' If the person nods yes and cannot speak, act immediately",
+            "Stand behind the person and wrap your arms around their waist",
+            "Make a fist with one hand and place it thumb-side against the middle of their abdomen, just above the navel",
+            "Grasp your fist with your other hand",
+            "Press into the abdomen with quick, upward thrusts",
+            "Repeat until the object is expelled or the person becomes unconscious",
+            "If unconscious, begin CPR"
+        ],
+        "notes": "For children under 1 year, use back blows and chest thrusts instead of abdominal thrusts",
+        "warning": "Seek medical attention even after successful choking rescue."
+    },
+    {
+        "id": "fa_007",
+        "title": "Road Accident Safety Protocol",
+        "emergency_level": "High",
+        "steps": [
+            "Ensure your own safety first - park safely and turn on hazard lights",
+            "Secure the accident scene - place warning triangles if available",
+            "Check for injured people and assess their condition",
+            "Call emergency services (108) if needed",
+            "Do not move severely injured people unless in immediate danger",
+            "Turn off vehicle ignitions and activate hazard warning lights",
+            "Provide first aid if trained",
+            "Collect information (vehicle details, driver information, witnesses)",
+            "Take photos of the scene if safe to do so",
+            "Stay at the scene until emergency services arrive"
+        ],
+        "notes": "Cooperate with police and emergency services when they arrive",
+        "warning": "Never put yourself in danger to help others - your safety comes first."
+    }
+]

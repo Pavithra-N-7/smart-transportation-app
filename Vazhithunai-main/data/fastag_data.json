@@ -1,0 +1,124 @@
+{
+    "user_data": {
+        "name": "Senthil Kumar",
+        "email": "senthil.kumar@example.com",
+        "phone": "9876543210",
+        "vehicles": [
+            {
+                "id": "vehicle_001",
+                "type": "Car",
+                "make": "Hyundai",
+                "model": "i20",
+                "registration": "TN 01 AB 1234",
+                "fastag_id": "FTAG10987654321",
+                "bank": "ICICI Bank",
+                "balance": 850.75,
+                "last_recharge": "2023-11-25",
+                "last_transaction": {
+                    "date": "2023-12-02",
+                    "amount": 75.0,
+                    "location": "Poonamallee Toll Plaza",
+                    "receipt": "TR12345678"
+                }
+            },
+            {
+                "id": "vehicle_002",
+                "type": "SUV",
+                "make": "Mahindra",
+                "model": "XUV700",
+                "registration": "TN 01 CD 5678",
+                "fastag_id": "FTAG10987654322",
+                "bank": "HDFC Bank",
+                "balance": 1250.50,
+                "last_recharge": "2023-11-30",
+                "last_transaction": {
+                    "date": "2023-12-03",
+                    "amount": 125.0,
+                    "location": "Paranur Toll Plaza",
+                    "receipt": "TR12345679"
+                }
+            }
+        ]
+    },
+    "recent_transactions": [
+        {
+            "id": "trans_001",
+            "vehicle_reg": "TN 01 AB 1234",
+            "date": "2023-12-02",
+            "time": "14:30:15",
+            "toll_plaza": "Poonamallee Toll Plaza",
+            "amount": 75.0,
+            "status": "Success",
+            "receipt": "TR12345678"
+        },
+        {
+            "id": "trans_002",
+            "vehicle_reg": "TN 01 CD 5678",
+            "date": "2023-12-03",
+            "time": "09:15:22",
+            "toll_plaza": "Paranur Toll Plaza",
+            "amount": 125.0,
+            "status": "Success",
+            "receipt": "TR12345679"
+        },
+        {
+            "id": "trans_003",
+            "vehicle_reg": "TN 01 AB 1234",
+            "date": "2023-11-28",
+            "time": "18:45:10",
+            "toll_plaza": "Chennasamudram Toll Plaza",
+            "amount": 55.0,
+            "status": "Success",
+            "receipt": "TR12345680"
+        },
+        {
+            "id": "trans_004",
+            "vehicle_reg": "TN 01 CD 5678",
+            "date": "2023-11-26",
+            "time": "11:20:05",
+            "toll_plaza": "Sriperumbudur Toll Plaza",
+            "amount": 95.0,
+            "status": "Success",
+            "receipt": "TR12345681"
+        },
+        {
+            "id": "trans_005",
+            "vehicle_reg": "TN 01 AB 1234",
+            "date": "2023-11-22",
+            "time": "07:50:30",
+            "toll_plaza": "Paranur Toll Plaza",
+            "amount": 75.0,
+            "status": "Success",
+            "receipt": "TR12345682"
+        }
+    ],
+    "recharge_history": [
+        {
+            "id": "rech_001",
+            "vehicle_reg": "TN 01 AB 1234",
+            "date": "2023-11-25",
+            "amount": 500.0,
+            "payment_method": "UPI",
+            "status": "Success",
+            "reference": "UPI123456789"
+        },
+        {
+            "id": "rech_002",
+            "vehicle_reg": "TN 01 CD 5678",
+            "date": "2023-11-30",
+            "amount": 1000.0,
+            "payment_method": "Credit Card",
+            "status": "Success",
+            "reference": "CC123456789"
+        },
+        {
+            "id": "rech_003",
+            "vehicle_reg": "TN 01 AB 1234",
+            "date": "2023-11-10",
+            "amount": 500.0,
+            "payment_method": "Net Banking",
+            "status": "Success",
+            "reference": "NB123456789"
+        }
+    ]
+}

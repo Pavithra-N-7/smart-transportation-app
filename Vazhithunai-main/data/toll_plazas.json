@@ -1,0 +1,154 @@
+[
+    {
+        "id": "toll_001",
+        "name": "Paranur Toll Plaza",
+        "location": "Chennai-Bangalore Highway (NH-4)",
+        "coordinates": [12.6968, 79.6197],
+        "fees": {
+            "Car/Jeep/Van": 75,
+            "LCV": 125,
+            "Bus/Truck": 255,
+            "Heavy Vehicle": 405
+        },
+        "payment_methods": ["FASTag", "Cash"],
+        "fastag_lanes": 6,
+        "cash_lanes": 2,
+        "status": "Active",
+        "current_waiting_time": "5 mins",
+        "nearest_city": "Chennai",
+        "distance_from_city": 40
+    },
+    {
+        "id": "toll_002",
+        "name": "Chennasamudram Toll Plaza",
+        "location": "Chennai-Bangalore Highway (NH-4)",
+        "coordinates": [12.9236, 79.3619],
+        "fees": {
+            "Car/Jeep/Van": 55,
+            "LCV": 95,
+            "Bus/Truck": 190,
+            "Heavy Vehicle": 305
+        },
+        "payment_methods": ["FASTag", "Cash"],
+        "fastag_lanes": 4,
+        "cash_lanes": 2,
+        "status": "Active",
+        "current_waiting_time": "10 mins",
+        "nearest_city": "Vellore",
+        "distance_from_city": 15
+    },
+    {
+        "id": "toll_003",
+        "name": "Poonamallee Toll Plaza",
+        "location": "Chennai-Bangalore Highway (NH-4)",
+        "coordinates": [13.0370, 80.0990],
+        "fees": {
+            "Car/Jeep/Van": 75,
+            "LCV": 120,
+            "Bus/Truck": 250,
+            "Heavy Vehicle": 400
+        },
+        "payment_methods": ["FASTag", "Cash"],
+        "fastag_lanes": 6,
+        "cash_lanes": 2,
+        "status": "Active",
+        "current_waiting_time": "15 mins",
+        "nearest_city": "Chennai",
+        "distance_from_city": 20
+    },
+    {
+        "id": "toll_004",
+        "name": "Sriperumbudur Toll Plaza",
+        "location": "Chennai-Bangalore Highway (NH-4)",
+        "coordinates": [12.9675, 79.9530],
+        "fees": {
+            "Car/Jeep/Van": 95,
+            "LCV": 160,
+            "Bus/Truck": 330,
+            "Heavy Vehicle": 525
+        },
+        "payment_methods": ["FASTag", "Cash"],
+        "fastag_lanes": 5,
+        "cash_lanes": 2,
+        "status": "Active",
+        "current_waiting_time": "5 mins",
+        "nearest_city": "Chennai",
+        "distance_from_city": 35
+    },
+    {
+        "id": "toll_005",
+        "name": "Perumanallur Toll Plaza",
+        "location": "Coimbatore-Salem Highway (NH-47)",
+        "coordinates": [11.1895, 77.5809],
+        "fees": {
+            "Car/Jeep/Van": 65,
+            "LCV": 105,
+            "Bus/Truck": 225,
+            "Heavy Vehicle": 355
+        },
+        "payment_methods": ["FASTag", "Cash"],
+        "fastag_lanes": 4,
+        "cash_lanes": 2,
+        "status": "Active",
+        "current_waiting_time": "5 mins",
+        "nearest_city": "Coimbatore",
+        "distance_from_city": 30
+    },
+    {
+        "id": "toll_006",
+        "name": "Madurai Bypass Toll Plaza",
+        "location": "Madurai Ring Road",
+        "coordinates": [9.9535, 78.0801],
+        "fees": {
+            "Car/Jeep/Van": 45,
+            "LCV": 75,
+            "Bus/Truck": 155,
+            "Heavy Vehicle": 240
+        },
+        "payment_methods": ["FASTag", "Cash"],
+        "fastag_lanes": 3,
+        "cash_lanes": 1,
+        "status": "Active",
+        "current_waiting_time": "3 mins",
+        "nearest_city": "Madurai",
+        "distance_from_city": 8
+    },
+    {
+        "id": "toll_007",
+        "name": "Ulundurpet Toll Plaza",
+        "location": "Chennai-Trichy Highway (NH-45)",
+        "coordinates": [11.6859, 79.3294],
+        "fees": {
+            "Car/Jeep/Van": 55,
+            "LCV": 90,
+            "Bus/Truck": 190,
+            "Heavy Vehicle": 300
+        },
+        "payment_methods": ["FASTag", "Cash"],
+        "fastag_lanes": 4,
+        "cash_lanes": 2,
+        "status": "Active",
+        "current_waiting_time": "8 mins",
+        "nearest_city": "Villupuram",
+        "distance_from_city": 40
+    },
+    {
+        "id": "toll_008",
+        "name": "Kappalur Toll Plaza",
+        "location": "Madurai-Dindigul Highway (NH-7)",
+        "coordinates": [9.9252, 77.9741],
+        "fees": {
+            "Car/Jeep/Van": 40,
+            "LCV": 70,
+            "Bus/Truck": 145,
+            "Heavy Vehicle": 230
+        },
+        "payment_methods": ["FASTag", "Cash"],
+        "fastag_lanes": 3,
+        "cash_lanes": 1,
+        "status": "Active",
+        "current_waiting_time": "5 mins",
+        "nearest_city": "Madurai",
+        "distance_from_city": 15
+    }
+]

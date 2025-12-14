@@ -1,0 +1,214 @@
+{
+    "buses": [
+        {
+            "id": "bus_001",
+            "operator": "TNSTC",
+            "route_number": "570",
+            "route": "Chennai to Vellore",
+            "type": "Super Deluxe",
+            "vehicle_number": "TN 01 N 5678",
+            "capacity": 45,
+            "current_location": [12.8718, 79.7340],
+            "current_status": "On Time",
+            "next_stop": "Kanchipuram",
+            "eta_to_next_stop": "15 minutes",
+            "schedule": [
+                {"stop": "Chennai Koyambedu", "time": "09:00"},
+                {"stop": "Kanchipuram", "time": "10:30"},
+                {"stop": "Walajapet", "time": "11:15"},
+                {"stop": "Vellore", "time": "12:00"}
+            ]
+        },
+        {
+            "id": "bus_002",
+            "operator": "TNSTC",
+            "route_number": "15B",
+            "route": "Chennai City Service",
+            "type": "Ordinary",
+            "vehicle_number": "TN 01 N 1234",
+            "capacity": 60,
+            "current_location": [13.0499, 80.2124],
+            "current_status": "Delayed",
+            "next_stop": "T. Nagar",
+            "eta_to_next_stop": "10 minutes",
+            "schedule": [
+                {"stop": "Broadway", "time": "08:00"},
+                {"stop": "Central", "time": "08:15"},
+                {"stop": "T. Nagar", "time": "08:45"},
+                {"stop": "Vadapalani", "time": "09:10"},
+                {"stop": "Porur", "time": "09:40"}
+            ]
+        },
+        {
+            "id": "bus_003",
+            "operator": "SETC",
+            "route_number": "MS123",
+            "route": "Chennai to Madurai",
+            "type": "AC Sleeper",
+            "vehicle_number": "TN 01 Z 9876",
+            "capacity": 30,
+            "current_location": [11.6643, 78.1460],
+            "current_status": "On Time",
+            "next_stop": "Salem",
+            "eta_to_next_stop": "5 minutes",
+            "schedule": [
+                {"stop": "Chennai Koyambedu", "time": "21:00"},
+                {"stop": "Villupuram", "time": "23:30"},
+                {"stop": "Trichy", "time": "02:30"},
+                {"stop": "Madurai", "time": "05:00"}
+            ]
+        },
+        {
+            "id": "bus_004",
+            "operator": "TNSTC",
+            "route_number": "430",
+            "route": "Coimbatore to Salem",
+            "type": "Express",
+            "vehicle_number": "TN 38 F 4567",
+            "capacity": 50,
+            "current_location": [11.2285, 77.4713],
+            "current_status": "On Time",
+            "next_stop": "Erode",
+            "eta_to_next_stop": "20 minutes",
+            "schedule": [
+                {"stop": "Coimbatore", "time": "07:30"},
+                {"stop": "Tiruppur", "time": "08:30"},
+                {"stop": "Erode", "time": "09:30"},
+                {"stop": "Salem", "time": "11:00"}
+            ]
+        },
+        {
+            "id": "bus_005",
+            "operator": "TNSTC",
+            "route_number": "215",
+            "route": "Madurai to Trichy",
+            "type": "Deluxe",
+            "vehicle_number": "TN 59 P 7890",
+            "capacity": 45,
+            "current_location": [9.9986, 78.5581],
+            "current_status": "Delayed",
+            "next_stop": "Melur",
+            "eta_to_next_stop": "10 minutes",
+            "schedule": [
+                {"stop": "Madurai", "time": "10:00"},
+                {"stop": "Melur", "time": "10:45"},
+                {"stop": "Trichy", "time": "12:30"}
+            ]
+        }
+    ],
+    "trains": [
+        {
+            "id": "train_001",
+            "operator": "Southern Railway",
+            "train_number": "12637",
+            "name": "Pandian Express",
+            "route": "Chennai to Madurai",
+            "type": "Superfast",
+            "current_location": [10.7905, 78.7047],
+            "current_status": "On Time",
+            "next_station": "Trichy",
+            "eta_to_next_station": "5 minutes",
+            "schedule": [
+                {"station": "Chennai Egmore", "arrival": "-", "departure": "21:40"},
+                {"station": "Tambaram", "arrival": "22:08", "departure": "22:10"},
+                {"station": "Villupuram", "arrival": "00:13", "departure": "00:15"},
+                {"station": "Trichy", "arrival": "04:30", "departure": "04:35"},
+                {"station": "Dindigul", "arrival": "06:08", "departure": "06:10"},
+                {"station": "Madurai", "arrival": "07:20", "departure": "-"}
+            ]
+        },
+        {
+            "id": "train_002",
+            "operator": "Southern Railway",
+            "train_number": "12679",
+            "name": "Intercity Express",
+            "route": "Chennai to Coimbatore",
+            "type": "Intercity",
+            "current_location": [13.0827, 80.2707],
+            "current_status": "Delayed by 15 minutes",
+            "next_station": "Chennai Central",
+            "eta_to_next_station": "Departing",
+            "schedule": [
+                {"station": "Chennai Central", "arrival": "-", "departure": "06:10"},
+                {"station": "Katpadi", "arrival": "08:08", "departure": "08:10"},
+                {"station": "Salem", "arrival": "10:50", "departure": "10:55"},
+                {"station": "Erode", "arrival": "12:05", "departure": "12:10"},
+                {"station": "Tiruppur", "arrival": "12:48", "departure": "12:50"},
+                {"station": "Coimbatore", "arrival": "13:45", "departure": "-"}
+            ]
+        },
+        {
+            "id": "train_003",
+            "operator": "Southern Railway",
+            "train_number": "16723",
+            "name": "Ananthapuri Express",
+            "route": "Chennai to Thiruvananthapuram",
+            "type": "Express",
+            "current_location": [8.7139, 77.7567],
+            "current_status": "On Time",
+            "next_station": "Tirunelveli",
+            "eta_to_next_station": "10 minutes",
+            "schedule": [
+                {"station": "Chennai Egmore", "arrival": "-", "departure": "20:15"},
+                {"station": "Villupuram", "arrival": "22:58", "departure": "23:00"},
+                {"station": "Trichy", "arrival": "02:05", "departure": "02:10"},
+                {"station": "Madurai", "arrival": "04:35", "departure": "04:45"},
+                {"station": "Virudhunagar", "arrival": "05:38", "departure": "05:40"},
+                {"station": "Kovilpatti", "arrival": "06:38", "departure": "06:40"},
+                {"station": "Tirunelveli", "arrival": "07:50", "departure": "08:00"},
+                {"station": "Nagercoil", "arrival": "09:35", "departure": "09:40"},
+                {"station": "Thiruvananthapuram", "arrival": "11:45", "departure": "-"}
+            ]
+        }
+    ],
+    "metros": [
+        {
+            "id": "metro_001",
+            "operator": "Chennai Metro Rail",
+            "line": "Blue Line",
+            "route": "Airport to Washermanpet",
+            "current_location": [13.0850, 80.2101],
+            "current_status": "On Time",
+            "next_station": "Government Estate",
+            "eta_to_next_station": "2 minutes",
+            "frequency": "Every 7 minutes",
+            "schedule": [
+                {"station": "Airport", "first_train": "05:00", "last_train": "23:00"},
+                {"station": "Meenambakkam", "first_train": "05:04", "last_train": "23:04"},
+                {"station": "Nanganallur Road", "first_train": "05:07", "last_train": "23:07"},
+                {"station": "Alandur", "first_train": "05:12", "last_train": "23:12"},
+                {"station": "Guindy", "first_train": "05:16", "last_train": "23:16"},
+                {"station": "Little Mount", "first_train": "05:19", "last_train": "23:19"},
+                {"station": "Saidapet", "first_train": "05:22", "last_train": "23:22"},
+                {"station": "Nandanam", "first_train": "05:25", "last_train": "23:25"},
+                {"station": "Teynampet", "first_train": "05:28", "last_train": "23:28"},
+                {"station": "AG-DMS", "first_train": "05:31", "last_train": "23:31"},
+                {"station": "Government Estate", "first_train": "05:34", "last_train": "23:34"},
+                {"station": "LIC", "first_train": "05:37", "last_train": "23:37"},
+                {"station": "Central", "first_train": "05:41", "last_train": "23:41"},
+                {"station": "Washermanpet", "first_train": "05:45", "last_train": "23:45"}
+            ]
+        },
+        {
+            "id": "metro_002",
+            "operator": "Chennai Metro Rail",
+            "line": "Green Line",
+            "route": "St. Thomas Mount to Chennai Central",
+            "current_location": [13.0722, 80.2458],
+            "current_status": "On Time",
+            "next_station": "Chennai Central",
+            "eta_to_next_station": "3 minutes",
+            "frequency": "Every 10 minutes",
+            "schedule": [
+                {"station": "St. Thomas Mount", "first_train": "05:30", "last_train": "23:00"},
+                {"station": "Alandur", "first_train": "05:35", "last_train": "23:05"},
+                {"station": "Ekkattuthangal", "first_train": "05:39", "last_train": "23:09"},
+                {"station": "Ashok Nagar", "first_train": "05:43", "last_train": "23:13"},
+                {"station": "Vadapalani", "first_train": "05:47", "last_train": "23:17"},
+                {"station": "Arumbakkam", "first_train": "05:51", "last_train": "23:21"},
+                {"station": "Koyambedu", "first_train": "05:55", "last_train": "23:25"},
+                {"station": "Chennai Central", "first_train": "06:15", "last_train": "23:45"}
+            ]
+        }
+    ]
+}
